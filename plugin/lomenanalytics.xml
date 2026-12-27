@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extension type="plugin" group="system" method="upgrade">
+	<name>System - Lomen Analytics</name>
+	<author>Lomen</author>
+	<creationDate>2026-12</creationDate>
+	<copyright>(C) 2026 Lomen</copyright>
+	<license>GNU General Public License version 2 or later; see LICENSE.txt</license>
+	<authorEmail>gustav@lomenanalytics.com</authorEmail>
+	<authorUrl>https://lomenanalytics.com</authorUrl>
+	<version>1.0.0</version>
+	<description>PLG_SYSTEM_LOMENANALYTICS_XML_DESCRIPTION</description>
+	<namespace path="src">Lomen\Plugin\System\LomenAnalytics</namespace>
+	<files>
+		<folder plugin="lomenanalytics">services</folder>
+		<folder>src</folder>
+		<folder>language</folder>
+		<filename>LICENSE.txt</filename>
+	</files>
+	<config>
+		<fields name="params">
+			<fieldset name="basic">
+				<field
+					name="site_id"
+					type="text"
+					label="PLG_SYSTEM_LOMENANALYTICS_SITE_ID_LABEL"
+					description="PLG_SYSTEM_LOMENANALYTICS_SITE_ID_DESC"
+					default=""
+					filter="raw"
+				/>
+			</fieldset>
+		</fields>
+	</config>
+	<updateservers>
+		<server type="extension" priority="1" name="Lomen Analytics">https://raw.githubusercontent.com/MrBananKaka123/joomla-lomen-analytics/main/update.xml</server>
+	</updateservers>
+</extension>
